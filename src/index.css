@@ -1,0 +1,112 @@
+:root{
+  --bg: #fafafa;
+  --card: #ffffff;
+  --muted: #666;
+  --accent: #4b7bec;
+  --brain-highlight: #ffb86b;
+  --nervous-highlight: #7bd389;
+}
+
+body{
+  margin:0;
+  font-family: Inter, Roboto, Arial, sans-serif;
+  background:var(--bg);
+  color:#222;
+}
+
+.app{
+  padding:20px;
+  max-width:1100px;
+  margin:0 auto;
+}
+
+.layout{
+  display:flex;
+  gap:20px;
+  align-items:flex-start;
+}
+
+.canvas-area{
+  flex: 2;
+}
+
+.controls{
+  width:320px;
+  flex: 1;
+}
+
+.visual-row{
+  display:flex;
+  gap:20px;
+}
+
+.visual-card{
+  background:var(--card);
+  padding:12px;
+  border-radius:8px;
+  box-shadow:0 1px 4px rgba(0,0,0,0.06);
+  width:480px;
+}
+
+.brain-svg{
+  width:100%;
+  height:320px;
+  display:block;
+}
+
+.nervous-svg{
+  width:100%;
+  height:320px;
+  display:block;
+}
+
+.control-panel{
+  background:var(--card);
+  padding:12px;
+  border-radius:8px;
+  box-shadow:0 1px 4px rgba(0,0,0,0.06);
+}
+
+.control-group{
+  margin-bottom:12px;
+  display:flex;
+  flex-direction:column;
+}
+
+input[type="checkbox"]{
+  margin-right:8px;
+}
+
+select{
+  padding:6px 8px;
+  border-radius:6px;
+  border:1px solid #ddd;
+  margin-top:6px;
+}
+
+.legend{
+  margin-top:16px;
+  background:var(--card);
+  padding:10px;
+  border-radius:8px;
+  box-shadow:0 1px 4px rgba(0,0,0,0.04);
+}
+
+.legend-swatch{
+  display:inline-block;
+  width:18px;
+  height:12px;
+  margin-right:8px;
+  vertical-align:middle;
+  border-radius:3px;
+  border:1px solid #ddd;
+}
+
+.swatch-brain{ background: var(--brain-highlight); }
+.swatch-nervous{ background: var(--nervous-highlight); }
+
+.footer{
+  margin-top:18px;
+  color:var(--muted);
+  font-size:13px;
+}
